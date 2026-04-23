@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "growthwork",
+  "private_key_id": "54c82f82954ffadb2250169b5980e54fb4191fad",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMeuo6NwN4/Yup\nOUpPR0ww28uwkZZZjzVXMs1MAzj/ZMKGoQK4U4+azr5NpskhaofTkXQbRX1XAjLG\nahtH7C6ezESDkgt53la6/ePCyTZwXgOQj0bWDTAOBOf8loR3SuJlRTExwxY/fMwo\nxiqJXNoAFeYF/qwuxeqxrSKF23NgKFG3G0QbWDTLtrZK82WGwIT0j1mU4YYv/1Ye\ntp43KLbipnfs0KbUx0dtNSOPstUS2Jp0hFZLCJ72eDP65ASrcafFbpR5ZrIpWDxV\neUNgm8oIm3XtbyytMFSpeTIGBBw6Fm+DZPlM69iM1J+3WqFbx+yXGhZ8Jgfgrt3g\nYSkFaaPRAgMBAAECggEACobxdBnM9fenrwiiCL7U71cBf4+fO/Ehf+G/rAAmeQ+I\n7EFx0GeM5x1psrm5dRz07TF51sWXFFmqn4hq6yL/q3E8vcFREe8ea/YSOb7+LH7K\nlDCsJuz64l3iS6C8JSAX07riM3uls5MLN7YsDnJXTtXRx9E6sBXEZW1Sb63CnNqe\n8bX7rm+t6hOxKD6CZxcQpA9HSFGyzWcPAjAXPaBf5qsvpmr8bgtizl0xHGLWFX4d\niJg+tYh2AlkqvY3fhS2yfEsKz8pKlNqu76j9ptXrv6cmxUgbGqLmodH+4GIcs7Vy\n1kHmQ8+qa3gTAILkWa8JFIU5YNOT7C/0+gP23YlnIQKBgQDyMZ0Kx6aBiqAIoM0u\nXSXMFsgso3XuaZEv5tSTjW4SPchHhHScGfqJZRNBiQb421G4jSZ/zr1EtwsOdT0E\nJwwqb+BLoQPi/IsJs4JVkboDwoWHDYFDWV4NMsis9ySRQ85P3xnXiW/ixCeFg3qI\n7pte7fVrp8Xkd7tWnl+d7sZ1rQKBgQDYIvAU4BwzgBgaK3bljVf5H1budABfi2kc\nQpLfSMp1+l8muczg661EC3iSPQBZO5vly50EoktjI7gHHhz7IE08PBkM/j1MlZBc\nyvE29tMCs7tOmGOjnlRiHd5yXUCUYlC7W7Olp7gv0UnSr0FNCiD2Zqd7euxMGK90\n5fmV5oNDNQKBgQDuz/kYHhGS/owateRb6UFR4szzJyMsOTAOWcAW1ohIuF76FiOd\noQgn3mCEaIdVb30/Sv9BWyvJy+u9D+FgbNhUKAi0yko40eiPYlAL7CvNdUuRBcIG\nFOLmhMLXusJ18rRGkai7nSuUIPMPdbuntg/CJUWwJ7i8NUumd3e1FTLf6QKBgGwy\n0U0iA/wkG+y95X91Cp1D+xjUKXurJqtnCG+O2QvGkuuoB9BxKwPtWiabMxl4pcqb\n67buKB8xOmcVxBxTR1boHwJKJBW6qdJKJgcF+QxZPWNTFk5KbKPRoBJQbIvby95/\nQaekFqiZdQNriJ0wfN/c8+r01mYh1XQHzLIl+4AhAoGBAK635a1fKIMs/XoyMnVi\nce7bHFmwEq6Eq9CIRI/emVm38gdllQ0Ol4cBxqwLG5O6MgApYqJ1K3MZr5Amra+a\nFZa8PDEg7pt2CQQnoK/f6BInX2hbSt0iVN2XEkZBIFUkr9b0ztBzbQNuqMBsybhs\nPVIiksxpeDu4jZOVtbGjfAIk\n-----END PRIVATE KEY-----\n",
+  "client_email": "ga4-chatgpt-connector@growthwork.iam.gserviceaccount.com",
+  "client_id": "107956162648640904515",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ga4-chatgpt-connector%40growthwork.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
